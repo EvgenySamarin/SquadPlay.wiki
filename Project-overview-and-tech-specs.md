@@ -1,17 +1,17 @@
 # Short description
 An Android application to organise game sessions with friends. The core functionality is a voting system combined with a calendar.
 
-# Technologies Used in the Project
-## Architecture
+# Architecture section
 * **MVVM (Model-View-ViewModel)**: Architectural pattern providing separation of concerns between application components.
 * **Unidirectional data flow**: To support predictable app behaviour. see more: https://developer.android.com/develop/ui/compose/architecture#udf
 
-### Layers:
+## Layers:
 Classic layering:
 - Data
 - Domain + models
 - Presentation
 
+# Technologies Used in the Project
 ## Database
 * **Firebase Realtime Database**: Cloud-based NoSQL database for storing application data (polls, friends, users).
 
