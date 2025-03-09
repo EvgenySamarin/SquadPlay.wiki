@@ -37,4 +37,4 @@ Classic layering:
 * **Kotlin Coroutines/Flow** for rx approach implementation
 * **Gradle**: Project build system.
 * **Markdown**: Markup language for documentation.
-* **Squircle-shape**: Source code of library to support squircle shape. see original repository inhttps://github.com/stoyan-vuchev/squircle-shape
+* **Squircle-shape**: Source code of library to support squircle shape. see original repository [squircle-shape](https://github.com/stoyan-vuchev/squircle-shape)
