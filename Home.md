@@ -13,7 +13,8 @@ Classic layering:
 
 # Technologies Used in the Project
 ## Database
-* **Firebase Realtime Database**: Cloud-based NoSQL database for storing application data (polls, friends, users).
+* **Firebase Realtime Database**: Cloud-based NoSQL database for storing simple data.
+* **Firebase Firestore Database**: Cloud-based NoSQL database for storing reach user's data (friends, profile etc.).
 
 ## Authentication
 * **Firebase Authentication**: Service for user authentication using Google accounts.
