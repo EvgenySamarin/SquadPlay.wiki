@@ -40,3 +40,6 @@ Classic layering:
 * **Markdown**: Markup language for documentation.
 * **Squircle-shape**: Source code of library to support squircle shape. see original repository [squircle-shape](https://github.com/stoyan-vuchev/squircle-shape)
 * **Coil-compose**: To load async images, see [coil-compose](https://coil-kt.github.io/coil/compose/)
+
+## Other
+* **GitHub Pages** to support deep links for application [GitHub Pages project](https://github.com/EvgenySamarin/EvgenySamarin.github.io)
